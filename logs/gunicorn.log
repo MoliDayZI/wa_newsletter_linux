@@ -1,0 +1,167 @@
+[2025-09-01 05:26:44 +0000] [9049] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 05:26:44 +0000] [9049] [INFO] Listening at: http://127.0.0.1:5000 (9049)
+[2025-09-01 05:26:44 +0000] [9049] [INFO] Using worker: sync
+[2025-09-01 05:26:44 +0000] [9050] [INFO] Booting worker with pid: 9050
+[2025-09-01 05:26:44 +0000] [9051] [INFO] Booting worker with pid: 9051
+[2025-09-01 05:26:44 +0000] [9052] [INFO] Booting worker with pid: 9052
+[2025-09-01 05:26:44 +0000] [9053] [INFO] Booting worker with pid: 9053
+[2025-09-01 05:28:30 +0000] [9053] [INFO] Worker exiting (pid: 9053)
+[2025-09-01 05:28:30 +0000] [9050] [INFO] Worker exiting (pid: 9050)
+[2025-09-01 05:28:30 +0000] [9049] [INFO] Handling signal: term
+[2025-09-01 05:28:30 +0000] [9052] [INFO] Worker exiting (pid: 9052)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+[2025-09-01 05:28:30 +0000] [9051] [INFO] Worker exiting (pid: 9051)
+[2025-09-01 05:28:30 +0000] [9049] [ERROR] Worker (pid:9053) was sent SIGTERM!
+[2025-09-01 05:28:30 +0000] [9049] [ERROR] Worker (pid:9050) was sent SIGTERM!
+[2025-09-01 05:28:31 +0000] [9049] [INFO] Shutting down: Master
+[2025-09-01 05:31:06 +0000] [9795] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 05:31:06 +0000] [9795] [INFO] Listening at: http://127.0.0.1:5000 (9795)
+[2025-09-01 05:31:06 +0000] [9795] [INFO] Using worker: gthread
+[2025-09-01 05:31:06 +0000] [9796] [INFO] Booting worker with pid: 9796
+[2025-09-01 05:47:25 +0000] [9795] [INFO] Handling signal: term
+[2025-09-01 05:47:26 +0000] [9796] [INFO] Worker exiting (pid: 9796)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+✅ WhatsApp Web открыт для fb1eaa06-925a-4e3a-ab8c-04aaa46943bf (профиль: /var/www/wa_newsletter/profiles/fb1eaa06-925a-4e3a-ab8c-04aaa46943bf)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+✅ WhatsApp Web открыт для 74ca4a44-6b51-4299-a468-1ebea4a26806 (профиль: /var/www/wa_newsletter/profiles/74ca4a44-6b51-4299-a468-1ebea4a26806)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+🛑 Chrome закрыт для 74ca4a44-6b51-4299-a468-1ebea4a26806
+[2025-09-01 05:47:26 +0000] [9795] [INFO] Shutting down: Master
+[2025-09-01 05:47:26 +0000] [12289] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 05:47:26 +0000] [12289] [INFO] Listening at: http://127.0.0.1:5000 (12289)
+[2025-09-01 05:47:26 +0000] [12289] [INFO] Using worker: gthread
+[2025-09-01 05:47:26 +0000] [12290] [INFO] Booting worker with pid: 12290
+[2025-09-01 05:49:06 +0000] [12289] [INFO] Handling signal: term
+[2025-09-01 05:49:07 +0000] [12290] [INFO] Worker exiting (pid: 12290)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+[2025-09-01 05:49:07 +0000] [12289] [INFO] Shutting down: Master
+[2025-09-01 05:49:07 +0000] [12699] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 05:49:07 +0000] [12699] [INFO] Listening at: http://127.0.0.1:5000 (12699)
+[2025-09-01 05:49:07 +0000] [12699] [INFO] Using worker: gthread
+[2025-09-01 05:49:07 +0000] [12700] [INFO] Booting worker with pid: 12700
+[2025-09-01 05:49:31 +0000] [12699] [INFO] Handling signal: term
+[2025-09-01 05:49:31 +0000] [12700] [INFO] Worker exiting (pid: 12700)
+[2025-09-01 05:49:31 +0000] [12699] [INFO] Shutting down: Master
+[2025-09-01 05:49:31 +0000] [12813] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 05:49:31 +0000] [12813] [INFO] Listening at: http://127.0.0.1:5000 (12813)
+[2025-09-01 05:49:31 +0000] [12813] [INFO] Using worker: gthread
+[2025-09-01 05:49:31 +0000] [12814] [INFO] Booting worker with pid: 12814
+[2025-09-01 05:57:28 +0000] [12813] [INFO] Handling signal: term
+[2025-09-01 05:57:29 +0000] [12814] [INFO] Worker exiting (pid: 12814)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+✅ WhatsApp Web открыт для ccb072e2-f38a-472e-89bf-586802d4b8a3 (профиль: /var/www/wa_newsletter/profiles/ccb072e2-f38a-472e-89bf-586802d4b8a3)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+🛑 Chrome закрыт для ccb072e2-f38a-472e-89bf-586802d4b8a3
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+✅ WhatsApp Web открыт для b1dd5011-b95b-429b-83ef-54a18a3d1dc5 (профиль: /var/www/wa_newsletter/profiles/b1dd5011-b95b-429b-83ef-54a18a3d1dc5)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для b1dd5011-b95b-429b-83ef-54a18a3d1dc5
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+[2025-09-01 05:57:29 +0000] [12813] [INFO] Shutting down: Master
+[2025-09-01 05:57:29 +0000] [14703] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 05:57:29 +0000] [14703] [INFO] Listening at: http://127.0.0.1:5000 (14703)
+[2025-09-01 05:57:29 +0000] [14703] [INFO] Using worker: gthread
+[2025-09-01 05:57:29 +0000] [14704] [INFO] Booting worker with pid: 14704
+[2025-09-01 06:05:09 +0000] [14703] [INFO] Handling signal: term
+[2025-09-01 06:05:09 +0000] [14704] [INFO] Worker exiting (pid: 14704)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+[2025-09-01 06:05:10 +0000] [14703] [INFO] Shutting down: Master
+[2025-09-01 06:05:10 +0000] [15492] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 06:05:10 +0000] [15492] [INFO] Listening at: http://127.0.0.1:5000 (15492)
+[2025-09-01 06:05:10 +0000] [15492] [INFO] Using worker: gthread
+[2025-09-01 06:05:10 +0000] [15493] [INFO] Booting worker with pid: 15493
+[2025-09-01 06:08:46 +0000] [15492] [INFO] Handling signal: term
+[2025-09-01 06:08:47 +0000] [15493] [INFO] Worker exiting (pid: 15493)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+❌ Ошибка запуска Chrome для c0b2f928-2003-473b-bd88-195e39076f65: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2025-09-01 06:08:47 +0000] [15492] [INFO] Shutting down: Master
+[2025-09-01 06:08:47 +0000] [16293] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 06:08:47 +0000] [16293] [INFO] Listening at: http://127.0.0.1:5000 (16293)
+[2025-09-01 06:08:47 +0000] [16293] [INFO] Using worker: gthread
+[2025-09-01 06:08:47 +0000] [16294] [INFO] Booting worker with pid: 16294
+[2025-09-01 06:13:24 +0000] [16293] [INFO] Handling signal: term
+[2025-09-01 06:13:24 +0000] [16294] [INFO] Worker exiting (pid: 16294)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+[2025-09-01 06:13:24 +0000] [16293] [INFO] Shutting down: Master
+[2025-09-01 06:13:24 +0000] [16909] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 06:13:24 +0000] [16909] [INFO] Listening at: http://127.0.0.1:5000 (16909)
+[2025-09-01 06:13:24 +0000] [16909] [INFO] Using worker: gthread
+[2025-09-01 06:13:24 +0000] [16910] [INFO] Booting worker with pid: 16910
+[2025-09-01 06:18:46 +0000] [16909] [INFO] Handling signal: term
+[2025-09-01 06:18:47 +0000] [16910] [INFO] Worker exiting (pid: 16910)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+[2025-09-01 06:18:47 +0000] [16909] [INFO] Shutting down: Master
+[2025-09-01 06:18:47 +0000] [17724] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 06:18:47 +0000] [17724] [INFO] Listening at: http://127.0.0.1:5000 (17724)
+[2025-09-01 06:18:47 +0000] [17724] [INFO] Using worker: gthread
+[2025-09-01 06:18:47 +0000] [17725] [INFO] Booting worker with pid: 17725
+[2025-09-01 06:23:36 +0000] [17724] [INFO] Handling signal: term
+[2025-09-01 06:23:37 +0000] [17725] [INFO] Worker exiting (pid: 17725)
+✅ WhatsApp Web открыт для c0b2f928-2003-473b-bd88-195e39076f65 (профиль: /var/www/wa_newsletter/profiles/c0b2f928-2003-473b-bd88-195e39076f65)
+🛑 Chrome закрыт для c0b2f928-2003-473b-bd88-195e39076f65
+[2025-09-01 06:23:37 +0000] [17724] [INFO] Shutting down: Master
+[2025-09-01 06:23:37 +0000] [18223] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 06:23:37 +0000] [18223] [INFO] Listening at: http://127.0.0.1:5000 (18223)
+[2025-09-01 06:23:37 +0000] [18223] [INFO] Using worker: gthread
+[2025-09-01 06:23:37 +0000] [18224] [INFO] Booting worker with pid: 18224
+[2025-09-01 07:14:31 +0000] [1112] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 07:14:31 +0000] [1112] [INFO] Listening at: http://127.0.0.1:5000 (1112)
+[2025-09-01 07:14:31 +0000] [1112] [INFO] Using worker: gthread
+[2025-09-01 07:14:31 +0000] [1134] [INFO] Booting worker with pid: 1134
+[2025-09-01 07:30:50 +0000] [1112] [INFO] Handling signal: term
+[2025-09-01 07:30:51 +0000] [1134] [INFO] Worker exiting (pid: 1134)
+[2025-09-01 07:30:51 +0000] [1112] [INFO] Shutting down: Master
+[2025-09-01 07:31:00 +0000] [1111] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 07:31:00 +0000] [1111] [INFO] Listening at: http://127.0.0.1:5000 (1111)
+[2025-09-01 07:31:00 +0000] [1111] [INFO] Using worker: gthread
+[2025-09-01 07:31:00 +0000] [1148] [INFO] Booting worker with pid: 1148
+[2025-09-01 07:41:10 +0000] [1111] [INFO] Handling signal: term
+[2025-09-01 07:41:11 +0000] [1148] [INFO] Worker exiting (pid: 1148)
+[2025-09-01 07:41:11 +0000] [1111] [INFO] Shutting down: Master
+[2025-09-01 07:41:26 +0000] [1127] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 07:41:26 +0000] [1127] [INFO] Listening at: http://127.0.0.1:5000 (1127)
+[2025-09-01 07:41:26 +0000] [1127] [INFO] Using worker: gthread
+[2025-09-01 07:41:26 +0000] [1168] [INFO] Booting worker with pid: 1168
+[2025-09-01 07:46:14 +0000] [1127] [INFO] Handling signal: term
+[2025-09-01 07:46:14 +0000] [1168] [INFO] Worker exiting (pid: 1168)
+[2025-09-01 07:46:14 +0000] [1127] [INFO] Shutting down: Master
+[2025-09-01 07:55:56 +0000] [1118] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 07:55:56 +0000] [1118] [INFO] Listening at: http://127.0.0.1:5000 (1118)
+[2025-09-01 07:55:56 +0000] [1118] [INFO] Using worker: gthread
+[2025-09-01 07:55:56 +0000] [1146] [INFO] Booting worker with pid: 1146
+[2025-09-01 07:57:28 +0000] [1118] [INFO] Handling signal: term
+[2025-09-01 07:57:28 +0000] [1146] [INFO] Worker exiting (pid: 1146)
+[2025-09-01 07:57:29 +0000] [1118] [INFO] Shutting down: Master
+[2025-09-01 08:00:38 +0000] [1113] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 08:00:38 +0000] [1113] [INFO] Listening at: http://127.0.0.1:5000 (1113)
+[2025-09-01 08:00:38 +0000] [1113] [INFO] Using worker: gthread
+[2025-09-01 08:00:38 +0000] [1143] [INFO] Booting worker with pid: 1143
+[2025-09-01 08:02:07 +0000] [1113] [INFO] Handling signal: term
+[2025-09-01 08:02:07 +0000] [1143] [INFO] Worker exiting (pid: 1143)
+[2025-09-01 08:02:07 +0000] [1113] [ERROR] Worker (pid:1143) was sent SIGTERM!
+[2025-09-01 08:02:07 +0000] [1113] [INFO] Shutting down: Master
+[2025-09-01 08:04:26 +0000] [1069] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 08:04:26 +0000] [1069] [INFO] Listening at: http://127.0.0.1:5000 (1069)
+[2025-09-01 08:04:26 +0000] [1069] [INFO] Using worker: gthread
+[2025-09-01 08:04:26 +0000] [1121] [INFO] Booting worker with pid: 1121
+[2025-09-01 08:05:53 +0000] [1069] [INFO] Handling signal: term
+[2025-09-01 08:05:54 +0000] [1121] [INFO] Worker exiting (pid: 1121)
+✅ WhatsApp Web открыт для 6f6cbc3f-b5a9-4672-8414-852d383ffe58 (профиль: /var/www/wa_newsletter/profiles/6f6cbc3f-b5a9-4672-8414-852d383ffe58)
+[2025-09-01 08:05:54 +0000] [1069] [INFO] Shutting down: Master
+[2025-09-01 08:11:21 +0000] [1020] [INFO] Starting gunicorn 23.0.0
+[2025-09-01 08:11:21 +0000] [1020] [INFO] Listening at: http://127.0.0.1:5000 (1020)
+[2025-09-01 08:11:21 +0000] [1020] [INFO] Using worker: gthread
+[2025-09-01 08:11:21 +0000] [1040] [INFO] Booting worker with pid: 1040
